@@ -15,7 +15,7 @@ export async function fetchPhotos(query){
         // 'params' are added to the end of the URL (like ?query=dogs&per_page=10)
         params:{
             query,  /* The search keyword received from the user */
-            per_page:10, /* Limit the results to 10 items per page */
+            per_page:16, /* Limit the results to 16 items per page */
             page:1,
         },
         // 'headers' are hidden metadata sent with the request, required for API key authentication
@@ -32,7 +32,7 @@ export async function fetchVideo(query){
     const res  = await axios.get('https://api.pexels.com/v1/videos/search', {
         params:{
             query,
-            per_page:10,
+            per_page:16,
             page:1,
         },
         headers:{
@@ -50,7 +50,7 @@ export async function fetchGify(query){
             // Giphy expects the API key as a URL parameter, rather than a hidden header
             api_key: GIPHY_KEY,
             q:query, /* Giphy strictly uses 'q' for the search query parameter */
-            limit:10,
+            limit:16,
             offset:0,
         }
     })

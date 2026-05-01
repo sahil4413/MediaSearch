@@ -20,12 +20,12 @@ const Tabs = () => {
   const activeTab = useSelector((state) => state.search.activeTab);
 
   return (
-    <div className='flex items-center justify-center gap-4 pb-8 pt-4'>
+    <div className='flex flex-wrap justify-center gap-3 pb-8 pt-4'>
      {/* Loop through our tabs array and render a button for each one */}
      {tabs.map(function(elem, idx){
         return <button 
         // Dynamic styling: If this tab is the "active" one, make it blue. Otherwise, make it gray.
-        className={`${activeTab === elem.label ? "bg-indigo-600 shadow-[0_0_10px_rgba(79,70,229,0.5)]" : "bg-gray-800 hover:bg-gray-700"} uppercase tracking-wider font-semibold text-white px-6 py-2 rounded-full cursor-pointer transition-all active:scale-95`}
+        className={`${activeTab === elem.label ? "bg-indigo-600 shadow-[0_0_10px_rgba(79,70,229,0.5)]" : "bg-gray-800 hover:bg-gray-700"} uppercase tracking-wider font-semibold text-white px-5 py-3 rounded-full cursor-pointer transition-all active:scale-95 min-w-[100px] text-center`}
         // React needs a unique 'key' when looping over arrays to keep track of elements efficiently
         key={idx}
         // When the user clicks this tab, we dispatch an action to tell Redux to update the global 'activeTab' state

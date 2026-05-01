@@ -17,13 +17,13 @@ const CollectionPage = () => {
     <div className="py-6">
 
       {collection.length > 0 ? (
-        <div className="flex justify-between items-center mb-8 border-b border-gray-800 pb-4">
+        <div className="flex flex-col gap-4 sm:flex-row sm:items-center justify-between mb-8 border-b border-gray-800 pb-4">
           <h2 className="text-3xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-indigo-400 to-cyan-400 tracking-wider">
             YOUR COLLECTIONS
           </h2>
           <button onClick={() => {
             clearAll()
-          }} className="active:scale-95 transition-all outline-none cursor-pointer border border-red-500 hover:bg-red-600 hover:text-white text-red-500 px-6 py-2 text-md font-semibold rounded-full shadow-lg">Clear All</button>
+          }} className="w-full sm:w-auto active:scale-95 transition-all outline-none cursor-pointer border border-red-500 hover:bg-red-600 hover:text-white text-red-500 px-6 py-3 text-md font-semibold rounded-full shadow-lg">Clear All</button>
         </div>
       ) : (
         <div className="flex flex-col items-center justify-center py-32 space-y-4">

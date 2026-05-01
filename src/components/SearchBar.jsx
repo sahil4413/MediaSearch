@@ -29,7 +29,7 @@ const SearchBar = () => {
   return (
     <div className="pt-10 pb-4">
         {/* We use an HTML <form> so the user can submit the search simply by pressing 'Enter' */}
-        <form onSubmit={submitHandler} className='flex gap-0 shadow-lg rounded-md overflow-hidden'>
+        <form onSubmit={submitHandler} className='flex flex-col sm:flex-row gap-3 shadow-lg rounded-xl overflow-hidden'>
             
             <input
             // Tie the input's value directly to our 'text' state
@@ -39,11 +39,11 @@ const SearchBar = () => {
               setText(e.target.value)
             }}
             required /* Forces the user to type something before hitting submit */
-            className='bg-gray-800 border-none text w-full text-white px-6 py-4 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-indigo-500 placeholder-gray-400 text-lg'
+            className='bg-gray-800 border-none text w-full text-white px-5 py-4 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-indigo-500 placeholder-gray-400 text-lg'
              type ="text" 
-             placeholder='Search Anything.....'></input>
+             placeholder='Search anything...' />
              
-            <button className='bg-indigo-600 font-semibold cursor-pointer text-white px-8 py-4 transition-colors hover:bg-indigo-500'>Search</button>
+            <button className='w-full sm:w-auto bg-indigo-600 font-semibold cursor-pointer text-white px-8 py-4 transition-colors hover:bg-indigo-500'>Search</button>
         </form>
     </div>
   )

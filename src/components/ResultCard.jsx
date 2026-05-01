@@ -13,7 +13,7 @@ const ResultCard = ({ item }) => {
     }
 
     return (
-        <div className='w-full h-80 bg-gray-900 border border-gray-800 hover:border-indigo-500 transition-colors duration-300 rounded-xl overflow-hidden relative group shadow-lg'>
+        <div className='w-full h-72 sm:h-80 bg-gray-900 border border-gray-800 hover:border-indigo-500 transition-colors duration-300 rounded-xl overflow-hidden relative group shadow-lg'>
             <a target='_blank' rel='noreferrer' className='h-full w-full block' href={item.url}>
                 {item.type === 'photo' && <img className='h-full w-full object-cover object-center group-hover:scale-105 transition-transform duration-500' src={item.src} alt={item.title} />}
                 {item.type === 'video' && <video className='h-full w-full object-cover object-center group-hover:scale-105 transition-transform duration-500' autoPlay loop muted src={item.src}></video>}

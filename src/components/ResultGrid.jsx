@@ -64,7 +64,7 @@ const ResultGrid = () => {
           </div>
         )}
         
-        {/* Responsive grid: 1 column small, 2 medium, 3 large, 4 x-large */}
+        {/* Responsive grid: 1 column small, 2 medium, 3 large, 4 on desktop */}
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 pb-20">
             
             {/* If we aren't loading, AND "photos" is active, loop over the photo results array */}
